@@ -1,0 +1,6 @@
+.env*
+*keypair*.json
+node_modules/
+transcripts*.tar.gz
+news-image-20261203-kit/
+out/

@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { width:1024px; height:1024px; background:#F4EFE3; font-family:'DejaVu Sans',sans-serif; color:#181510; overflow:hidden; }
+  .wrap { width:1024px; height:1024px; padding:26px 30px 30px; display:flex; flex-direction:column; }
+  .banner { text-align:center; border-bottom:5px solid #181510; padding-bottom:10px; }
+  .banner .kicker { font-size:15px; letter-spacing:6px; font-weight:bold; color:#C0392B; margin-bottom:4px; }
+  .banner h1 { font-size:44px; letter-spacing:1px; font-weight:bold; }
+  .banner .date { font-size:18px; letter-spacing:3px; margin-top:4px; font-weight:bold; }
+  .grid { flex:1; display:grid; grid-template-columns:repeat(4,1fr); grid-template-rows:repeat(2,1fr); gap:12px; padding-top:14px; }
+  .panel { border:2px solid #181510; background:#FBF7EC; display:flex; flex-direction:column; overflow:hidden; }
+  .art { height:210px; position:relative; overflow:hidden; border-bottom:2px solid #181510; }
+  .art svg { width:100%; height:100%; display:block; }
+  .foot { margin-top:12px; border-top:3px solid #181510; text-align:center; font-size:11px; font-weight:bold; letter-spacing:2px; color:#3B362C; padding-top:7px; }
+  .txt { padding:8px 9px 9px; display:flex; flex-direction:column; flex:1; }
+  .hl { font-size:14.5px; font-weight:bold; letter-spacing:0.2px; line-height:1.15; margin-bottom:5px; }
+  .cap { font-size:11.5px; line-height:1.3; color:#3B362C; }
+  .tag { position:absolute; top:0; left:0; background:#C0392B; color:#FBF7EC; font-size:9.5px; font-weight:bold; letter-spacing:1.5px; padding:2px 7px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="banner">
+    <div class="kicker">GLOBAL HEADLINES</div>
+    <h1>THE WORLD</h1>
+    <div class="date">DECEMBER 3, 2026</div>
+  </div>
+  <div class="grid">
+
+    <!-- 1 HORMUZ -->
+    <div class="panel">
+      <div class="art">
+        <div class="tag">MIDDLE EAST</div>
+        <svg viewBox="0 0 200 118" preserveAspectRatio="xMidYMid slice">
+          <rect width="200" height="118" fill="#22364A"/>
+          <rect y="62" width="200" height="56" fill="#16283A"/>
+          <path d="M40 62 h110 l-12 24 h-86 z" fill="#8A2B1E"/>
+          <rect x="78" y="44" width="34" height="20" fill="#B9442F"/>
+          <rect x="84" y="30" width="8" height="16" fill="#B9442F"/>
+          <circle cx="96" cy="26" r="7" fill="#E8A13B"/>
+          <path d="M88 18 q8 -14 18 -4 q-6 -16 -14 -12 z" fill="#E8A13B"/>
+          <path d="M60 10 l6 10 M70 6 l3 8 M132 12 l-5 9" stroke="#D9D2C0" stroke-width="2.5"/>
+          <ellipse cx="120" cy="86" rx="30" ry="5" fill="#0D1B29"/>
+        </svg>
+      </div>
+      <div class="txt">
+        <div class="hl">STRAIT OF HORMUZ</div>
+        <div class="cap">Tanker hit by mine; Iran threatens US targets</div>
+      </div>
+    </div>
+
+    <!-- 2 KYIV -->
+    <div class="panel">
+      <div class="art">
+        <div class="tag">EUROPE</div>
+        <svg viewBox="0 0 200 118" preserveAspectRatio="xMidYMid slice">
+          <rect width="200" height="118" fill="#1E1B22"/>
+          <circle cx="160" cy="24" r="12" fill="#E8E2CE"/>
+          <rect x="30" y="52" width="120" height="46" fill="#5A5350"/>
+          <path d="M60 52 q30 -30 60 0 z" fill="#6E6660"/>
+          <path d="M88 22 h4 v12 h-4 z" fill="#6E6660"/>
+          <path d="M38 52 l26 46 M70 52 l8 46 M100 52 l-6 46 M126 52 l-20 46" stroke="#1E1B22" stroke-width="3"/>
+          <path d="M150 30 l30 60 M170 30 l10 68" stroke="#C0392B" stroke-width="3"/>
+          <rect x="42" y="66" width="14" height="32" fill="#2E2A31"/>
+          <rect x="104" y="66" width="14" height="32" fill="#2E2A31"/>
+        </svg>
+      </div>
+      <div class="txt">
+        <div class="hl">KYIV UNDER ATTACK</div>
+        <div class="cap">Russian strikes kill 24; opera singer among dead</div>
+      </div>
+    </div>
+
+    <!-- 3 GAZA -->
+    <div class="panel">
+      <div class="art">
+        <div class="tag">GAZA</div>
+        <svg viewBox="0 0 200 118" preserveAspectRatio="xMidYMid slice">
+          <rect width="200" height="118" fill="#5E6A72"/>
+          <path d="M0 0 h200 v30 h-200 z" fill="#49555E"/>
+          <path d="M20 8 l0 14 M55 4 l0 16 M95 10 l0 14 M135 5 l0 15 M170 9 l0 13" stroke="#B9CBd4" stroke-width="3"/>
+          <rect y="78" width="200" height="40" fill="#6E8494"/>
+          <path d="M25 78 l28 -30 l28 30 z" fill="#EDE7D4"/>
+          <path d="M88 78 l24 -26 l24 26 z" fill="#D8D0B8"/>
+          <path d="M145 78 l22 -24 l22 24 z" fill="#EDE7D4"/>
+          <path d="M0 88 q30 -6 60 0 t60 0 t60 0 t20 0 v30 h-200 z" fill="#52708A"/>
+        </svg>
+      </div>
+      <div class="txt">
+        <div class="hl">GAZA STORM</div>
+        <div class="cap">Floods swamp 20,000 displacement tents</div>
+      </div>
+    </div>
+
+    <!-- 4 MAURITANIA -->
+    <div class="panel">
+      <div class="art">
+        <div class="tag">AFRICA</div>
+        <svg viewBox="0 0 200 118" preserveAspectRatio="xMidYMid slice">
+          <rect width="200" height="118" fill="#28425C"/>
+          <path d="M0 70 q25 -12 50 0 t50 0 t50 0 t50 0 v48 h-200 z" fill="#1B3046"/>
+          <path d="M40 74 l120 -10 l-30 30 l-70 4 z" fill="#C46A2B"/>
+          <circle cx="70" cy="60" r="5" fill="#E8DFC8"/>
+          <circle cx="88" cy="56" r="5" fill="#E8DFC8"/>
+          <circle cx="106" cy="52" r="5" fill="#E8DFC8"/>
+          <circle cx="124" cy="50" r="5" fill="#E8DFC8"/>
+          <path d="M100 30 l16 -22 M120 34 l22 -14" stroke="#D9D2C0" stroke-width="2.5"/>
+          <path d="M0 92 q25 -10 50 0 t50 0 t50 0 t50 0" stroke="#3E5E7E" stroke-width="4" fill="none"/>
+        </svg>
+      </div>
+      <div class="txt">
+        <div class="hl">ATLANTIC TRAGEDY</div>
+        <div class="cap">Migrant boat capsizes; 224 dead</div>
+      </div>
+    </div>
+
+    <!-- 5 CLIMATE -->
+    <div class="panel">
+      <div class="art">
+        <div class="tag">CLIMATE</div>
+        <svg viewBox="0 0 200 118" preserveAspectRatio="xMidYMid slice">
+          <rect width="200" height="118" fill="#E9DFC8"/>
+          <circle cx="78" cy="62" r="34" fill="#3D7A5A"/>
+          <path d="M56 48 q14 -10 30 -2 M52 70 q18 8 34 2 M74 30 q4 20 -2 62" stroke="#2C5A44" stroke-width="4" fill="none"/>
+          <rect x="112" y="30" width="16" height="52" rx="8" fill="#D8D0B8" stroke="#181510" stroke-width="2"/>
+          <rect x="112" y="44" width="16" height="38" rx="8" fill="#C0392B"/>
+          <circle cx="120" cy="84" r="11" fill="#C0392B" stroke="#181510" stroke-width="2"/>
+          <line x1="98" y1="58" x2="140" y2="58" stroke="#181510" stroke-width="2" stroke-dasharray="4 3"/>
+        </svg>
+      </div>
+      <div class="txt">
+        <div class="hl">PLANET +2.0&#176;C</div>
+        <div class="cap">First month ever above 2&#176;C warming</div>
+      </div>
+    </div>
+
+    <!-- 6 AI vs ENCRYPTION -->
+    <div class="panel">
+      <div class="art">
+        <div class="tag">TECH</div>
+        <svg viewBox="0 0 200 118" preserveAspectRatio="xMidYMid slice">
+          <rect width="200" height="118" fill="#20242E"/>
+          <path d="M30 20 h40 M30 20 v30 M110 20 h40 M170 20 v30 M30 90 v-30 M170 90 h-40 M30 90 h20 M170 90 v-30" stroke="#3D4A5C" stroke-width="3" fill="none"/>
+          <circle cx="30" cy="20" r="4" fill="#5C6E84"/><circle cx="170" cy="20" r="4" fill="#5C6E84"/>
+          <circle cx="30" cy="90" r="4" fill="#5C6E84"/><circle cx="170" cy="90" r="4" fill="#5C6E84"/>
+          <path d="M84 52 v-12 a16 16 0 0 1 32 0 v12" fill="none" stroke="#9AA6B4" stroke-width="7"/>
+          <rect x="76" y="52" width="48" height="36" rx="6" fill="#C0392B"/>
+          <path d="M100 60 l-8 12 h10 l-6 12" stroke="#FBF7EC" stroke-width="3.5" fill="none"/>
+          <path d="M140 44 l14 8 M60 40 l-12 10" stroke="#E8A13B" stroke-width="3"/>
+        </svg>
+      </div>
+      <div class="txt">
+        <div class="hl">AI vs ENCRYPTION</div>
+        <div class="cap">Tech giants warn AI threatens RSA codes</div>
+      </div>
+    </div>
+
+    <!-- 7 INDIA -->
+    <div class="panel">
+      <div class="art">
+        <div class="tag">SOUTH ASIA</div>
+        <svg viewBox="0 0 200 118" preserveAspectRatio="xMidYMid slice">
+          <rect width="200" height="118" fill="#E9DFC8"/>
+          <path d="M40 66 h120 v14 h-120 z" fill="#8A6A3E"/>
+          <path d="M55 66 q45 -34 90 0 z" fill="#A5814E"/>
+          <path d="M70 66 q30 -22 60 0 z" fill="#8A6A3E"/>
+          <path d="M30 70 q70 -50 140 0" stroke="#181510" stroke-width="3" fill="none"/>
+          <g stroke="#181510" stroke-width="3" fill="#C0392B">
+            <circle cx="62" cy="90" r="7"/><circle cx="92" cy="92" r="7"/><circle cx="122" cy="90" r="7"/><circle cx="150" cy="92" r="7"/>
+          </g>
+          <path d="M62 84 v-14 M92 86 v-12 M122 84 v-14 M150 86 v-12" stroke="#181510" stroke-width="3"/>
+        </svg>
+      </div>
+      <div class="txt">
+        <div class="hl">INDIA WOMEN'S QUOTA</div>
+        <div class="cap">Parliament passes 33% reservation bill</div>
+      </div>
+    </div>
+
+    <!-- 8 HAITI -->
+    <div class="panel">
+      <div class="art">
+        <div class="tag">AMERICAS</div>
+        <svg viewBox="0 0 200 118" preserveAspectRatio="xMidYMid slice">
+          <rect width="200" height="118" fill="#5E5648"/>
+          <rect x="16" y="30" width="34" height="60" fill="#6E6656"/>
+          <rect x="150" y="24" width="36" height="66" fill="#6E6656"/>
+          <rect x="60" y="44" width="26" height="46" fill="#6E6656"/>
+          <rect x="118" y="40" width="24" height="50" fill="#6E6656"/>
+          <rect x="22" y="40" width="8" height="10" fill="#3B362C"/><rect x="36" y="40" width="8" height="10" fill="#3B362C"/>
+          <rect x="158" y="34" width="8" height="10" fill="#3B362C"/><rect x="172" y="34" width="8" height="10" fill="#3B362C"/>
+          <g fill="#2E3A46">
+            <rect x="86" y="58" width="10" height="26"/><circle cx="91" cy="52" r="6"/>
+            <rect x="104" y="56" width="10" height="28"/><circle cx="109" cy="50" r="6"/>
+          </g>
+          <rect x="99" y="62" width="6" height="18" fill="#C0392B"/>
+          <rect y="88" width="200" height="30" fill="#4A4438"/>
+        </svg>
+      </div>
+      <div class="txt">
+        <div class="hl">HAITI OFFENSIVE</div>
+        <div class="cap">Salvadoran troops join anti-gang push</div>
+      </div>
+    </div>
+
+  </div>
+  <div class="foot">SOURCES: DEMOCRACY NOW &middot; ANADOLU AGENCY &middot; THE HINDU &middot; NEWSCURA &middot; WORLD ROUNDUP 3 DEC 2026</div>
+</div>
+</body>
+</html>
